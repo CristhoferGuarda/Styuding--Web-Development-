@@ -5,14 +5,20 @@
 }
 
 :root{
-    --bg: #adaef6; --card: #fff;
-    --link: #00ddff; --link2: #a200ff; --link3: #001aff; --linkact: #ff00b3;
+    --bg: #adaef6; --card: #d3d3ff; --text: #001eff;
+    --link: #0258ba; --link2: #0b19bd; --link3: #001eff; --linkact: #ff00b3;
+}
+
+.dark{
+    --bg: #0f0a18; --card: #2f1f37; --text: #ba83e1;
+    --link: #bc88ff; --link2: #d665ff; --link3: #e340ff; --linkact: #ff00b3;
 }
 
 body{
     background: var(--bg);
+    color: var(--text);
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
     justify-content: center;
     min-height: 100vh;
@@ -20,13 +26,22 @@ body{
 
 }
 
-
 .card{  
     background: var(--card);
     border-radius: 10px;
     padding: 15px 20px 20px 20px;
     max-width: 600px;
 
+}
+
+.card button{
+    border-radius: 10px;
+}
+
+.bttn{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
 }
 
 main a:link{
