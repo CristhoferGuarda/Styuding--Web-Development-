@@ -5,3 +5,5 @@
 - HTML;
 - CSS;
 - JS.
+
+Este é um pequeno projeto simples para que eu pudesse entender um pouco de responsividade (HTML/CSS) e JS na prática.
